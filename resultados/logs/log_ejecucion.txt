@@ -1,0 +1,250 @@
+Iniciando simulacion comparativa: Normal vs Con Falla de Gateway
+
+====================================================
+Escenario: LORAWAN | Politica: BIOINSPIRED | Falla: NO
+====================================================
+Debug Assignments for BIOINSPIRED (LORAWAN) - Falla: NO
+  Gateway 0 has 6 sensors
+  Gateway 1 has 9 sensors
+  Gateway 2 has 7 sensors
+  Gateway 3 has 8 sensors
+  Fog Node 0 CPU Load MIPS: 1400.0 / 2800
+  Fog Node 1 CPU Load MIPS: 900.0 / 2800
+  Fog Node 2 CPU Load MIPS: 700.0 / 2800
+fog-cuenca-0 is shifting fog_filter north.
+Creating cloud_storage on device cloud
+Creating local_analyzer on device cloud
+Creating fog_filter on device cloud
+Creating alert_engine on device cloud
+Creating fog_filter on device fog-cuenca-1
+Creating local_analyzer on device fog-cuenca-1
+Creating alert_engine on device fog-cuenca-1
+Creating fog_filter on device fog-cuenca-2
+Creating local_analyzer on device fog-cuenca-2
+Creating alert_engine on device fog-cuenca-2
+Creating sensor_gateway on device gateway-LORAWAN-0
+Creating sensor_gateway on device gateway-LORAWAN-1
+Creating sensor_gateway on device gateway-LORAWAN-2
+Creating sensor_gateway on device gateway-LORAWAN-3
+0.0 Submitted application hidroponia_cuenca_app
+=========================================
+============== RESULTS ==================
+=========================================
+EXECUTION TIME : 134
+=========================================
+APPLICATION LOOP DELAYS
+=========================================
+[HYDRO_SENSOR, sensor_gateway, fog_filter, local_analyzer, alert_engine, HYDRO_ACTUATOR] ---> null
+=========================================
+TUPLE CPU EXECUTION DELAY
+=========================================
+HYDRO_SENSOR ---> 9.888750835689397
+=========================================
+cloud : Energy Consumed = 2776857.1428571427
+fog-cuenca-0 : Energy Consumed = 166866.59999999995
+fog-cuenca-1 : Energy Consumed = 214677.99999999994
+fog-cuenca-2 : Energy Consumed = 214677.99999999994
+gateway-LORAWAN-0 : Energy Consumed = 60000.000000000095
+gateway-LORAWAN-1 : Energy Consumed = 59999.99999999999
+gateway-LORAWAN-2 : Energy Consumed = 59999.99999999939
+gateway-LORAWAN-3 : Energy Consumed = 60000.0
+Cost of execution in cloud = 160000.0
+Total network usage = 0.0
+Escenario finalizado: LORAWAN | BIOINSPIRED
+
+====================================================
+Escenario: LORAWAN | Politica: BIOINSPIRED | Falla: SI
+====================================================
+Debug Assignments for BIOINSPIRED (LORAWAN) - Falla: SI
+  Gateway 0 has 13 sensors
+  Gateway 1 has 0 sensors
+  Gateway 2 has 8 sensors
+  Gateway 3 has 9 sensors
+  Fog Node 0 CPU Load MIPS: 2200.0 / 2800
+  Fog Node 1 CPU Load MIPS: 0.0 / 2800
+  Fog Node 2 CPU Load MIPS: 800.0 / 2800
+gateway-LORAWAN-0 is shifting sensor_gateway north.
+fog-cuenca-0 is shifting fog_filter north.
+Creating cloud_storage on device cloud
+Creating local_analyzer on device cloud
+Creating fog_filter on device cloud
+Creating alert_engine on device cloud
+Creating sensor_gateway on device fog-cuenca-0
+Creating fog_filter on device fog-cuenca-1
+Creating local_analyzer on device fog-cuenca-1
+Creating alert_engine on device fog-cuenca-1
+Creating fog_filter on device fog-cuenca-2
+Creating local_analyzer on device fog-cuenca-2
+Creating alert_engine on device fog-cuenca-2
+Creating sensor_gateway on device gateway-LORAWAN-1
+Creating sensor_gateway on device gateway-LORAWAN-2
+Creating sensor_gateway on device gateway-LORAWAN-3
+0.0 Submitted application hidroponia_cuenca_app
+=========================================
+============== RESULTS ==================
+=========================================
+EXECUTION TIME : 75
+=========================================
+APPLICATION LOOP DELAYS
+=========================================
+null ---> null
+[HYDRO_SENSOR, sensor_gateway, fog_filter, local_analyzer, alert_engine, HYDRO_ACTUATOR] ---> null
+=========================================
+TUPLE CPU EXECUTION DELAY
+=========================================
+HYDRO_SENSOR ---> 9.451684671461438
+=========================================
+cloud : Energy Consumed = 2776857.1428571427
+fog-cuenca-0 : Energy Consumed = 214207.79201097135
+fog-cuenca-1 : Energy Consumed = 214677.99999999994
+fog-cuenca-2 : Energy Consumed = 214677.99999999994
+gateway-LORAWAN-0 : Energy Consumed = 30000.0
+gateway-LORAWAN-1 : Energy Consumed = 60000.0
+gateway-LORAWAN-2 : Energy Consumed = 60000.000000000015
+gateway-LORAWAN-3 : Energy Consumed = 59999.99999999984
+Cost of execution in cloud = 160000.0
+Total network usage = 3152.5
+Escenario finalizado: LORAWAN | BIOINSPIRED
+
+====================================================
+Escenario: LORAWAN | Politica: ANT_COLONY | Falla: NO
+====================================================
+Debug Assignments for ANT_COLONY (LORAWAN) - Falla: NO
+  Gateway 0 has 8 sensors
+  Gateway 1 has 8 sensors
+  Gateway 2 has 5 sensors
+  Gateway 3 has 9 sensors
+  Fog Node 0 CPU Load MIPS: 1700.0 / 2800
+  Fog Node 1 CPU Load MIPS: 800.0 / 2800
+  Fog Node 2 CPU Load MIPS: 500.0 / 2800
+fog-cuenca-0 is shifting fog_filter north.
+Creating cloud_storage on device cloud
+Creating local_analyzer on device cloud
+Creating fog_filter on device cloud
+Creating alert_engine on device cloud
+Creating fog_filter on device fog-cuenca-1
+Creating local_analyzer on device fog-cuenca-1
+Creating alert_engine on device fog-cuenca-1
+Creating fog_filter on device fog-cuenca-2
+Creating local_analyzer on device fog-cuenca-2
+Creating alert_engine on device fog-cuenca-2
+Creating sensor_gateway on device gateway-LORAWAN-0
+Creating sensor_gateway on device gateway-LORAWAN-1
+Creating sensor_gateway on device gateway-LORAWAN-2
+Creating sensor_gateway on device gateway-LORAWAN-3
+0.0 Submitted application hidroponia_cuenca_app
+=========================================
+============== RESULTS ==================
+=========================================
+EXECUTION TIME : 53
+=========================================
+APPLICATION LOOP DELAYS
+=========================================
+null ---> null
+[HYDRO_SENSOR, sensor_gateway, fog_filter, local_analyzer, alert_engine, HYDRO_ACTUATOR] ---> null
+null ---> null
+=========================================
+TUPLE CPU EXECUTION DELAY
+=========================================
+HYDRO_SENSOR ---> 6.777531949947392
+=========================================
+cloud : Energy Consumed = 2776857.1428571427
+fog-cuenca-0 : Energy Consumed = 166866.59999999995
+fog-cuenca-1 : Energy Consumed = 214677.99999999994
+fog-cuenca-2 : Energy Consumed = 214677.99999999994
+gateway-LORAWAN-0 : Energy Consumed = 60000.0000000007
+gateway-LORAWAN-1 : Energy Consumed = 60000.00000000099
+gateway-LORAWAN-2 : Energy Consumed = 59999.999999999985
+gateway-LORAWAN-3 : Energy Consumed = 60000.00000000026
+Cost of execution in cloud = 160000.0
+Total network usage = 3152.5
+Escenario finalizado: LORAWAN | ANT_COLONY
+
+====================================================
+Escenario: LORAWAN | Politica: ANT_COLONY | Falla: SI
+====================================================
+Debug Assignments for ANT_COLONY (LORAWAN) - Falla: SI
+  Gateway 0 has 11 sensors
+  Gateway 1 has 0 sensors
+  Gateway 2 has 8 sensors
+  Gateway 3 has 11 sensors
+  Fog Node 0 CPU Load MIPS: 2200.0 / 2800
+  Fog Node 1 CPU Load MIPS: 0.0 / 2800
+  Fog Node 2 CPU Load MIPS: 800.0 / 2800
+fog-cuenca-0 is shifting local_analyzer north.
+fog-cuenca-0 is shifting fog_filter north.
+Creating cloud_storage on device cloud
+Creating local_analyzer on device cloud
+Creating alert_engine on device cloud
+Creating fog_filter on device cloud
+Creating fog_filter on device fog-cuenca-1
+Creating local_analyzer on device fog-cuenca-1
+Creating alert_engine on device fog-cuenca-1
+Creating fog_filter on device fog-cuenca-2
+Creating local_analyzer on device fog-cuenca-2
+Creating alert_engine on device fog-cuenca-2
+Creating sensor_gateway on device gateway-LORAWAN-0
+Creating sensor_gateway on device gateway-LORAWAN-1
+Creating sensor_gateway on device gateway-LORAWAN-2
+Creating sensor_gateway on device gateway-LORAWAN-3
+0.0 Submitted application hidroponia_cuenca_app
+=========================================
+============== RESULTS ==================
+=========================================
+EXECUTION TIME : 42
+=========================================
+APPLICATION LOOP DELAYS
+=========================================
+null ---> null
+[HYDRO_SENSOR, sensor_gateway, fog_filter, local_analyzer, alert_engine, HYDRO_ACTUATOR] ---> null
+null ---> null
+null ---> null
+=========================================
+TUPLE CPU EXECUTION DELAY
+=========================================
+HYDRO_SENSOR ---> 9.530432220312214
+=========================================
+cloud : Energy Consumed = 2776857.1428571427
+fog-cuenca-0 : Energy Consumed = 166866.59999999995
+fog-cuenca-1 : Energy Consumed = 214677.99999999994
+fog-cuenca-2 : Energy Consumed = 214677.99999999994
+gateway-LORAWAN-0 : Energy Consumed = 60000.00000000004
+gateway-LORAWAN-1 : Energy Consumed = 60000.0
+gateway-LORAWAN-2 : Energy Consumed = 59999.99999999969
+gateway-LORAWAN-3 : Energy Consumed = 60000.00000000096
+Cost of execution in cloud = 160000.0
+Total network usage = 3152.5
+Escenario finalizado: LORAWAN | ANT_COLONY
+
+====================================================
+Escenario: LORAWAN | Politica: PARTICLE_SWARM | Falla: NO
+====================================================
+Debug Assignments for PARTICLE_SWARM (LORAWAN) - Falla: NO
+  Gateway 0 has 8 sensors
+  Gateway 1 has 7 sensors
+  Gateway 2 has 7 sensors
+  Gateway 3 has 8 sensors
+  Fog Node 0 CPU Load MIPS: 1600.0 / 2800
+  Fog Node 1 CPU Load MIPS: 700.0 / 2800
+  Fog Node 2 CPU Load MIPS: 700.0 / 2800
+fog-cuenca-0 is shifting fog_filter north.
+Creating cloud_storage on device cloud
+Creating local_analyzer on device cloud
+Creating fog_filter on device cloud
+Creating alert_engine on device cloud
+Creating fog_filter on device fog-cuenca-1
+Creating local_analyzer on device fog-cuenca-1
+Creating alert_engine on device fog-cuenca-1
+Creating fog_filter on device fog-cuenca-2
+Creating local_analyzer on device fog-cuenca-2
+Creating alert_engine on device fog-cuenca-2
+Creating sensor_gateway on device gateway-LORAWAN-0
+Creating sensor_gateway on device gateway-LORAWAN-1
+Creating sensor_gateway on device gateway-LORAWAN-2
+Creating sensor_gateway on device gateway-LORAWAN-3
+0.0 Submitted application hidroponia_cuenca_app
+=========================================
+============== RESULTS ==================
+=========================================
+EXECUTION TIME : 48
+=========================================
